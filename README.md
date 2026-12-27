@@ -1,4 +1,18 @@
-# vsFluid · Windows handoff and source backup
+# vsFluid for Windows
+
+A lightweight browser for people and AI agents. Browse in personal tabs, connect an MCP client to an isolated agent workspace, or try the offline Studio demo.
+
+[Windows setup](WINDOWS.md) · [Performance audit](WINDOWS-AUDIT.md) · [All screenshots](docs/previews/)
+
+[![vsFluid Start Page in dark mode with site shortcuts and Agent Tasks](docs/previews/start-dark.png)](docs/previews/start-dark.png)
+
+| Light mode | Agent Tasks · Alpine light demo |
+| --- | --- |
+| [![Start Page in light mode](docs/previews/start-light.png)](docs/previews/start-light.png) | [![Offline Studio demo with an alpine landscape](docs/previews/tasks.png)](docs/previews/tasks.png) |
+| **Appearance and search** | **History and autocomplete** |
+| [![Theme and search engine preferences](docs/previews/settings.png)](docs/previews/settings.png) | [![Controls for local address suggestions and clearing history](docs/previews/settings-history.png)](docs/previews/settings-history.png) |
+
+## Windows handoff and source backup
 
 **Reference version 0.22.0** · macOS build 39 · iOS and iPadOS build 45
 
