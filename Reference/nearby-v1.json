@@ -1,0 +1,52 @@
+[
+  {
+    "hello" : {
+      "name" : "vsFluid Mac A0B1C2",
+      "version" : 1
+    }
+  },
+  {
+    "revision" : {
+      "id" : "AAAAAAAA-0000-4000-8000-000000000001",
+      "project" : {
+        "brief" : "Add a reset button",
+        "id" : "BBBBBBBB-0000-4000-8000-000000000001",
+        "mode" : "Playground",
+        "revision" : 1,
+        "source" : "<p>Count 0</p>",
+        "title" : "Counter",
+        "website" : ""
+      }
+    }
+  },
+  {
+    "delivered" : {
+      "_0" : "AAAAAAAA-0000-4000-8000-000000000001"
+    }
+  },
+  {
+    "revision" : {
+      "id" : "AAAAAAAA-0000-4000-8000-000000000002",
+      "project" : {
+        "brief" : "Add a reset button",
+        "id" : "BBBBBBBB-0000-4000-8000-000000000001",
+        "mode" : "Playground",
+        "parentID" : "AAAAAAAA-0000-4000-8000-000000000001",
+        "revision" : 2,
+        "source" : "<p>Count 0</p><button>Reset</button>",
+        "title" : "Counter",
+        "website" : ""
+      }
+    }
+  },
+  {
+    "mcp" : {
+      "_0" : "http://192.0.2.12:54321/mcp"
+    }
+  },
+  {
+    "mcp" : {
+
+    }
+  }
+]

@@ -1,0 +1,338 @@
+{
+  "browser" : {
+    "adjacentTabs" : false,
+    "agentCursor" : true,
+    "allowAutoplay" : true,
+    "appearance" : "System",
+    "autoLogin" : true,
+    "backgroundLinks" : false,
+    "blockPopups" : true,
+    "closeLast" : true,
+    "fullAddress" : true,
+    "gestures" : true,
+    "homepage" : "",
+    "javaScript" : true,
+    "search" : "DuckDuckGo",
+    "shortcuts" : true,
+    "sidebar" : false,
+    "siteIcons" : true,
+    "tabHome" : false,
+    "windowHome" : false,
+    "zoom" : 100
+  },
+  "default" : "gpt-6-luna",
+  "models" : [
+    {
+      "cachedInput" : 0.01,
+      "endpoint" : "https://api.openai.com/v1/responses",
+      "id" : "gpt-6-luna",
+      "input" : 0.10000000000000001,
+      "maxOutput" : 1024,
+      "output" : 0.5,
+      "provider" : "OpenAI",
+      "title" : "GPT-6 Luna"
+    },
+    {
+      "cachedInput" : 0.050000000000000003,
+      "endpoint" : "https://api.openai.com/v1/responses",
+      "id" : "gpt-6.1-terra",
+      "input" : 1,
+      "maxOutput" : 1024,
+      "output" : 5,
+      "provider" : "OpenAI",
+      "title" : "GPT-6.1 Terra"
+    },
+    {
+      "cachedInput" : 0.10000000000000001,
+      "endpoint" : "https://api.openai.com/v1/responses",
+      "id" : "gpt-6.2-sol",
+      "input" : 2,
+      "maxOutput" : 2048,
+      "output" : 10,
+      "provider" : "OpenAI",
+      "title" : "GPT-6.2 Sol"
+    },
+    {
+      "cachedInput" : 0.40000000000000002,
+      "endpoint" : "https://api.openai.com/v1/responses",
+      "id" : "gpt-6.3-astra",
+      "input" : 8,
+      "maxOutput" : 2048,
+      "output" : 40,
+      "provider" : "OpenAI",
+      "title" : "GPT-6.3 Astra"
+    },
+    {
+      "cachedInput" : 0.5,
+      "endpoint" : "https://api.openai.com/v1/responses",
+      "id" : "chat-latest",
+      "input" : 5,
+      "maxOutput" : 1024,
+      "output" : 30,
+      "provider" : "OpenAI",
+      "title" : "ChatGPT Instant"
+    },
+    {
+      "cachedInput" : 0.40000000000000002,
+      "endpoint" : "https://api.openai.com/v1/responses",
+      "id" : "gpt-6.2-astra",
+      "input" : 8,
+      "maxOutput" : 2048,
+      "output" : 40,
+      "provider" : "OpenAI",
+      "title" : "GPT-6.2 Astra"
+    },
+    {
+      "cachedInput" : 0.10000000000000001,
+      "endpoint" : "https://api.openai.com/v1/responses",
+      "id" : "gpt-6.1-sol",
+      "input" : 2,
+      "maxOutput" : 2048,
+      "output" : 10,
+      "provider" : "OpenAI",
+      "title" : "GPT-6.1 Sol"
+    },
+    {
+      "cachedInput" : 1,
+      "endpoint" : "https://api.openai.com/v1/responses",
+      "id" : "gpt-6-astra",
+      "input" : 10,
+      "maxOutput" : 2048,
+      "output" : 50,
+      "provider" : "OpenAI",
+      "title" : "GPT-6 Astra"
+    },
+    {
+      "cachedInput" : 0.20000000000000001,
+      "endpoint" : "https://api.openai.com/v1/responses",
+      "id" : "gpt-6-sol",
+      "input" : 2,
+      "maxOutput" : 1024,
+      "output" : 10,
+      "provider" : "OpenAI",
+      "title" : "GPT-6 Sol"
+    },
+    {
+      "cachedInput" : 0.5,
+      "endpoint" : "https://api.openai.com/v1/responses",
+      "id" : "gpt-5.6-sol",
+      "input" : 5,
+      "maxOutput" : 1024,
+      "output" : 30,
+      "provider" : "OpenAI",
+      "title" : "GPT-5.6 Sol"
+    },
+    {
+      "cachedInput" : 0.20000000000000001,
+      "endpoint" : "https://api.openai.com/v1/responses",
+      "id" : "gpt-5.6-terra",
+      "input" : 2,
+      "maxOutput" : 1024,
+      "output" : 12,
+      "provider" : "OpenAI",
+      "title" : "GPT-5.6 Terra"
+    },
+    {
+      "cachedInput" : 0.02,
+      "endpoint" : "https://api.openai.com/v1/responses",
+      "id" : "gpt-5.6-luna",
+      "input" : 0.20000000000000001,
+      "maxOutput" : 1024,
+      "output" : 1.2,
+      "provider" : "OpenAI",
+      "title" : "GPT-5.6 Luna"
+    },
+    {
+      "cachedInput" : 0.5,
+      "endpoint" : "https://api.openai.com/v1/responses",
+      "id" : "gpt-5.5",
+      "input" : 5,
+      "maxOutput" : 1024,
+      "output" : 30,
+      "provider" : "OpenAI",
+      "title" : "GPT-5.5"
+    },
+    {
+      "cachedInput" : 30,
+      "endpoint" : "https://api.openai.com/v1/responses",
+      "id" : "gpt-5.5-pro",
+      "input" : 30,
+      "maxOutput" : 2048,
+      "output" : 180,
+      "provider" : "OpenAI",
+      "title" : "GPT-5.5 Pro"
+    },
+    {
+      "cachedInput" : 0.25,
+      "endpoint" : "https://api.openai.com/v1/responses",
+      "id" : "gpt-5.4",
+      "input" : 2.5,
+      "maxOutput" : 1024,
+      "output" : 15,
+      "provider" : "OpenAI",
+      "title" : "GPT-5.4"
+    },
+    {
+      "cachedInput" : 30,
+      "endpoint" : "https://api.openai.com/v1/responses",
+      "id" : "gpt-5.4-pro",
+      "input" : 30,
+      "maxOutput" : 2048,
+      "output" : 180,
+      "provider" : "OpenAI",
+      "title" : "GPT-5.4 Pro"
+    },
+    {
+      "cachedInput" : 0.074999999999999997,
+      "endpoint" : "https://api.openai.com/v1/responses",
+      "id" : "gpt-5.4-mini",
+      "input" : 0.75,
+      "maxOutput" : 512,
+      "output" : 4.5,
+      "provider" : "OpenAI",
+      "title" : "GPT-5.4 mini"
+    },
+    {
+      "cachedInput" : 0.17499999999999999,
+      "endpoint" : "https://api.openai.com/v1/responses",
+      "id" : "gpt-5.2",
+      "input" : 1.75,
+      "maxOutput" : 1024,
+      "output" : 14,
+      "provider" : "OpenAI",
+      "title" : "GPT-5.2"
+    },
+    {
+      "cachedInput" : 21,
+      "endpoint" : "https://api.openai.com/v1/responses",
+      "id" : "gpt-5.2-pro",
+      "input" : 21,
+      "maxOutput" : 2048,
+      "output" : 168,
+      "provider" : "OpenAI",
+      "title" : "GPT-5.2 Pro"
+    },
+    {
+      "cachedInput" : 4,
+      "endpoint" : "https://api.anthropic.com/v1/messages",
+      "id" : "claude-opus-5-5",
+      "input" : 4,
+      "maxOutput" : 1024,
+      "output" : 20,
+      "provider" : "Anthropic",
+      "title" : "Claude Opus 5.5"
+    },
+    {
+      "cachedInput" : 2,
+      "endpoint" : "https://api.anthropic.com/v1/messages",
+      "id" : "claude-sonnet-5-5",
+      "input" : 2,
+      "maxOutput" : 1024,
+      "output" : 10,
+      "provider" : "Anthropic",
+      "title" : "Claude Sonnet 5.5"
+    },
+    {
+      "cachedInput" : 0.10000000000000001,
+      "endpoint" : "https://api.anthropic.com/v1/messages",
+      "id" : "claude-haiku-5-5",
+      "input" : 0.10000000000000001,
+      "maxOutput" : 1024,
+      "output" : 0.5,
+      "provider" : "Anthropic",
+      "title" : "Claude Haiku 5.5"
+    },
+    {
+      "cachedInput" : 3,
+      "endpoint" : "https://generativelanguage.googleapis.com/v1beta/interactions",
+      "id" : "gemini-4-neon",
+      "input" : 3,
+      "maxOutput" : 1024,
+      "output" : 15,
+      "provider" : "Google",
+      "title" : "Gemini Neon"
+    },
+    {
+      "cachedInput" : 0.29999999999999999,
+      "endpoint" : "https://generativelanguage.googleapis.com/v1beta/interactions",
+      "id" : "gemini-3.5-flash-lite",
+      "input" : 0.29999999999999999,
+      "maxOutput" : 1024,
+      "output" : 2.5,
+      "provider" : "Google",
+      "title" : "Gemini 3.5 Flash-Lite"
+    }
+  ],
+  "profiles" : [
+    {
+      "capture" : true,
+      "diagnostics" : false,
+      "enabled" : true,
+      "id" : "D6A615ED-62AE-4192-AD11-000000000001",
+      "instructions" : "Review the brand, navigation and saved items.",
+      "interact" : true,
+      "memoryOnly" : false,
+      "name" : "Rae",
+      "role" : "Brand and navigation",
+      "scripts" : false,
+      "shared" : false,
+      "websites" : ""
+    },
+    {
+      "capture" : true,
+      "diagnostics" : false,
+      "enabled" : true,
+      "id" : "D6A615ED-62AE-4192-AD11-000000000002",
+      "instructions" : "Work on illustrations and landscape layers.",
+      "interact" : true,
+      "memoryOnly" : false,
+      "name" : "Ivo",
+      "role" : "Illustration",
+      "scripts" : false,
+      "shared" : false,
+      "websites" : ""
+    },
+    {
+      "capture" : true,
+      "diagnostics" : false,
+      "enabled" : true,
+      "id" : "D6A615ED-62AE-4192-AD11-000000000003",
+      "instructions" : "Check readability, typography and copy.",
+      "interact" : true,
+      "memoryOnly" : false,
+      "name" : "Mira",
+      "role" : "Typography and copy",
+      "scripts" : false,
+      "shared" : false,
+      "websites" : ""
+    },
+    {
+      "capture" : true,
+      "diagnostics" : false,
+      "enabled" : true,
+      "id" : "D6A615ED-62AE-4192-AD11-000000000004",
+      "instructions" : "Test interactive elements and calls to action.",
+      "interact" : true,
+      "memoryOnly" : false,
+      "name" : "Kit",
+      "role" : "Interaction design",
+      "scripts" : false,
+      "shared" : false,
+      "websites" : ""
+    },
+    {
+      "capture" : true,
+      "diagnostics" : false,
+      "enabled" : true,
+      "id" : "D6A615ED-62AE-4192-AD11-000000000005",
+      "instructions" : "Review card layouts and collections.",
+      "interact" : true,
+      "memoryOnly" : false,
+      "name" : "Sol",
+      "role" : "Collections and cards",
+      "scripts" : false,
+      "shared" : false,
+      "websites" : ""
+    }
+  ]
+}
